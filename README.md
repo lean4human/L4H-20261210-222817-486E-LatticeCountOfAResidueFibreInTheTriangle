@@ -1,3 +1,19 @@
+# Lattice count of a residue fibre in the triangle
+
+## Original statement
+
+Fix integers $n,M\ge1$ and residues $a,b$ modulo $M$. The number of integer pairs $(m,k)$ with $0\le k<m<n$, $m+k\ge n$, $m\equiv a$ and $k\equiv b\pmod M$ is at most $(n+2M)^2/(4M^2)$.
+
+## Source or original work
+
+The cited manuscript, version 2.
+
+## Definitions and assumptions
+
+$n\ge1$, $M\ge1$.
+
+[Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
+
 # Lean4Human Proof Workspace
 
 **English** · [简体中文](#简体中文)
