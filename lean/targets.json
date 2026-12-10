@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-222817-486E-LatticeCountOfAResidueFibreInTheTriangle",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "Fix integers $n,M\\ge1$ and residues $a,b$ modulo $M$. The number of integer pairs $(m,k)$ with $0\\le k<m<n$, $m+k\\ge n$, $m\\equiv a$ and $k\\equiv b\\pmod M$ is at most $(n+2M)^2/(4M^2)$.",
+          "title": "Lattice count of a residue fibre in the triangle",
+          "value": "It converts the residue sieve into the explicit bound of the finite-prime theorem.\n\nThe proof counts the admissible pairs row by row in the triangle and completes the square to obtain the stated bound."
+        },
+        "zh": {
+          "statement": "固定整数 $n,M\\ge1$ 与模 $M$ 的剩余类 $a,b$。满足 $0\\le k<m<n$，$m+k\\ge n$，$m\\equiv a$，$k\\equiv b\\pmod M$ 的整数对 $(m,k)$ 的个数至多为 $(n+2M)^2/(4M^2)$。",
+          "title": "三角形内剩余类纤维的格点计数",
+          "value": "它把剩余类筛法转化为有限素数定理中的显式上界。\n\n证明在三角形内逐行计数可取的数对，并通过配方得到所述上界。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Haobo Ma",
+          "Wenlin Zhang"
+        ],
+        "locator": "Manuscript lines 336–342",
+        "path": "README.md",
+        "prior_credit": "Proved by Haobo Ma and Wenlin Zhang.",
+        "revision": "a9e609916e8a97f9232244fbc98f9b7ab3e1415b",
+        "sha256": "78723202a36dfbd8e931e9b8ddae7dd35818fdaab360da7b8c8eb9d241a1847a"
+      },
+      "state": "preparing",
+      "target_digest": "1ca46eda5e75276435663ac946ab7079a16cb937f3b865161ca6a9f512182846"
+    }
+  }
 }
