@@ -24,6 +24,30 @@
           "value": "它把剩余类筛法转化为有限素数定理中的显式上界。\n\n证明在三角形内逐行计数可取的数对，并通过配方得到所述上界。"
         }
       },
+      "review": {
+        "boundary_cases": "Empty fibre allowed (count 0).",
+        "correspondence": {
+          "conclusion": "$\\#\\{(m,k)\\in\\mathbb Z^2:0\\le k<m<n,\\ m+k\\ge n,\\ m\\equiv a,\\ k\\equiv b\\ (M)\\}\\le (n+2M)^2/(4M^2)$.",
+          "correspondence": "Integers n,M≥1 and arbitrary integer representatives a,b are used. The set of integer pairs with 0≤k<m<n, n≤m+k, m≡a and k≡b (mod M) is written via `Int.ModEq`. It lies in [0,n)², so `Set.ncard` is its true size. The bound (n+2M)²/(4M²) is computed in ℝ with genuine division, so there is no truncation, and the empty fibre is allowed as in the source.",
+          "definitions": "None beyond integer congruence.",
+          "hypotheses": "$n\\ge1$, $M\\ge1$.",
+          "reviewer": "site-review-vSxWB1O2Pt9jJd9zCGKS9LqC6B0gnNrT74FzFbkK4h8",
+          "scope": "Original curated target direct-d62779fe8263c002f1201886 / written-result only. Source classification and authors retained. No formal proof or new authorship is asserted.",
+          "source_statement": "Fix integers $n,M\\ge1$ and residues $a,b$ modulo $M$. The number of integer pairs $(m,k)$ with $0\\le k<m<n$, $m+k\\ge n$, $m\\equiv a$ and $k\\equiv b\\pmod M$ is at most $(n+2M)^2/(4M^2)$."
+        },
+        "dependencies": "Elementary row counting and completing the square.",
+        "domains": "$n,M,a,b\\in\\mathbb Z$; pairs $(m,k)\\in\\mathbb Z^2$; bound in $\\mathbb R$.",
+        "evidence": {
+          "audit_sha256": "b194557a24f06703457c3b32e2d5d73ab5238be5d0af1539d7c3ad3046d7e06e",
+          "owner_pull_request": 1,
+          "proposal_sha256": "1165bad63c1dcc0dd3622ce4c81c51192de45952b879b4423a87c5ebe701490e"
+        },
+        "nonvacuity": "$n=4$, $M=1$: the set is $\\{(3,1),(3,2)\\}$ of size 2 $\\le 36/4$; checked for $1\\le n\\le64$, $1\\le M\\le16$ in verify.py.",
+        "preparer": "site-publication-a9e609916e8a97f9232244fbc98f9b7ab3e1415b",
+        "reviewer": "site-review-vSxWB1O2Pt9jJd9zCGKS9LqC6B0gnNrT74FzFbkK4h8",
+        "source_sha256": "78723202a36dfbd8e931e9b8ddae7dd35818fdaab360da7b8c8eb9d241a1847a",
+        "target_digest": "1ca46eda5e75276435663ac946ab7079a16cb937f3b865161ca6a9f512182846"
+      },
       "source": {
         "authors": [
           "Haobo Ma",
@@ -35,7 +59,7 @@
         "revision": "a9e609916e8a97f9232244fbc98f9b7ab3e1415b",
         "sha256": "78723202a36dfbd8e931e9b8ddae7dd35818fdaab360da7b8c8eb9d241a1847a"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "1ca46eda5e75276435663ac946ab7079a16cb937f3b865161ca6a9f512182846"
     }
   }
